@@ -10,7 +10,7 @@ export const revalidate = false;
 const SIZE = { width: 1200, height: 630 };
 
 export async function GET(_request: Request, { params }: { params: { slug: string[] } }) {
-  const summary = findSummary(params.slug);
+  const summary = findSummary(slug);
   if (!summary) {
     return new Response('Briefing not found', {
       status: 404,
